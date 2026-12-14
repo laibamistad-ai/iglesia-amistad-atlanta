@@ -786,7 +786,36 @@
 
     <div class="eventos-list">
        <div class="eventos-list" style="border-top:1px solid var(--line); padding: 32px 0;">
-      <p style="color:#8C7F63;">Por el momento no tenemos eventos programados — vuelve pronto, o síguenos en <a href="https://www.youtube.com/@AmistadAtlanta" target="_blank" rel="noopener">YouTube</a> para enterarte de las próximas actividades.</p>
+      <style>
+  .evento-destacado{display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .evento-destacado .flyer{display:block;line-height:0;background:#0b1220}
+  .evento-destacado .flyer img{width:100%;height:100%;object-fit:cover;display:block}
+  .evento-destacado .info{padding:32px 30px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+  .evento-destacado .tag{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-deep);font-weight:700}
+  .evento-destacado h3{font-family:'Fraunces',serif;color:var(--navy);font-size:1.7rem;line-height:1.2;margin:0}
+  .evento-destacado .sub{font-family:'Fraunces',serif;font-style:italic;color:var(--navy);margin:0 0 6px}
+  .evento-destacado ul{list-style:none;margin:6px 0 14px;padding:0;display:grid;gap:6px;color:#3a3a3a}
+  .evento-destacado ul li strong{color:var(--navy)}
+  @media(max-width:760px){.evento-destacado{grid-template-columns:1fr}.evento-destacado .info{padding:24px 20px}}
+</style>
+
+<article class="evento-destacado">
+  <a class="flyer" href="images/navidad-2026.jpg" target="_blank" rel="noopener">
+    <img src="images/navidad-2026.jpg" alt="Servicio de Navidad — Belén: Un Pequeño Pueblo, Un Gran Rey. 20 de diciembre, 4:00 PM" loading="lazy">
+  </a>
+  <div class="info">
+    <span class="tag">Domingo 20 de diciembre · 4:00 PM</span>
+    <h3>Servicio de Navidad</h3>
+    <p class="sub">Belén: Un Pequeño Pueblo, Un Gran Rey</p>
+    <ul>
+      <li><strong>Texto:</strong> Mateo 2:1-12</li>
+      <li><strong>Predicador invitado:</strong> Pastor Arturo Rodríguez — Iglesia Internacional Nueva Vida en Jesús</li>
+      <li><strong>Habrá:</strong> cánticos navideños, rifas y cena navideña</li>
+      <li><strong>Lugar:</strong> 1150 Niles Ave NW, Atlanta, GA 30318</li>
+    </ul>
+    <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=1150+Niles+Ave+NW+Atlanta+GA+30318" target="_blank" rel="noopener">Cómo llegar</a>
+  </div>
+</article>
     </div>
       </div>
     </div>
