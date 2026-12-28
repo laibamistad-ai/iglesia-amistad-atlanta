@@ -666,7 +666,71 @@
     <p style="margin-top:28px;"><a href="https://www.youtube.com/@AmistadAtlanta" target="_blank" rel="noopener">Ver todos los sermones en nuestro canal de YouTube →</a></p>
   </div>
 </section>
+  
+<!-- ---------- DAR ---------- -->
+<section id="dar" class="giving">
+  <style>
+    .giving { padding: 40px 20px; }
+    .giving * { box-sizing: border-box; }
+    .giving-panel { max-width: 1200px; margin: 0 auto; background: #24385A; color: #F3EBDD; border-radius: 14px; padding: clamp(28px, 6vw, 96px) clamp(20px, 6vw, 96px); }
+    .giving-grid { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
+    .giving-main { flex: 999 1 480px; min-width: 0; }
+    .giving-side { flex: 1 1 300px; display: flex; flex-direction: column; gap: 24px; }
+    .giving h2 { color: #FFFFFF; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.15; margin: 0 0 18px; }
+    .giving-lead { font-size: 19px; line-height: 1.65; margin: 0 0 12px; color: #E9E1D3; }
+    .giving-verse { font-style: italic; font-size: 17px; margin: 0 0 32px; color: #D9C59A; }
+    .giving-form { background: #FFFFFF; border-radius: 12px; padding: 8px; scroll-margin-top: 90px; }
+    .giving-card { background: #2F4568; border: 1px solid #4A5F80; border-radius: 6px; padding: 28px; }
+    .giving-card h3 { color: #FFFFFF; font-size: 22px; margin: 0 0 10px; }
+    .giving-card p { font-size: 17px; line-height: 1.6; margin: 0; color: #E9E1D3; }
+    .giving-btn { display: inline-block; margin-top: 18px; padding: 14px 26px; border-radius: 6px; background: #D9C59A; color: #1B2A44; font-weight: 600; text-decoration: none; }
+    .giving-btn:hover { background: #E8D7B0; }
+    .giving-qr { display: block; width: 100%; max-width: 260px; height: auto; margin-top: 18px; background: #FFFFFF; padding: 12px; border-radius: 8px; }
+    .giving-small { font-size: 15px !important; margin-top: 12px !important; color: #C9D2E0 !important; word-break: break-word; }
+  </style>
 
+  <div class="giving-panel">
+    <div class="giving-grid">
+      <div class="giving-main">
+        <h2>Dar es un acto de adoración</h2>
+        <p class="giving-lead">Tus ofrendas sostienen el ministerio de esta iglesia y alcanzan a nuestra comunidad con el evangelio. Gracias por tu fidelidad y generosidad.</p>
+        <p class="giving-verse">"Dios ama al que da con alegría." — 2 Corintios 9:7</p>
+        <div class="giving-form" id="dar-form">
+          <div data-zeffy-embed data-form-url="/embed/donation-form/adoremos-a-dios-con-nuestros-diezmos-y-ofrendas"></div>
+          <div data-zeffy-embed-fallback style="display:none;">
+            <div style="position:relative;overflow:hidden;height:450px;width:100%;">
+              <iframe title="Donation form powered by Zeffy" style="position:absolute;border:0;top:0;left:0;bottom:0;right:0;width:100%;height:100%" data-zeffy-embed-src="https://www.zeffy.com/embed/donation-form/adoremos-a-dios-con-nuestros-diezmos-y-ofrendas" allowpaymentrequest allowTransparency="true"></iframe>
+            </div>
+          </div>
+          <script
+            src="https://www.zeffy.com/embed/v2/zeffy-embed.js"
+            onerror="document.querySelectorAll('[data-zeffy-embed-fallback]').forEach(function(el){el.style.display='block';el.querySelectorAll('iframe[data-zeffy-embed-src]').forEach(function(f){f.src=f.getAttribute('data-zeffy-embed-src');});});">
+          </script>
+        </div>
+      </div>
+
+      <div class="giving-side">
+        <div class="giving-card">
+          <h3>Sé un sostenedor mensual</h3>
+          <p>Únete al equipo que sostiene este ministerio cada mes. Una ofrenda constante, aunque sea pequeña, nos ayuda a planificar y servir mejor.</p>
+          <p class="giving-small">En el formulario, elige <strong>"Mensual"</strong> antes de escribir la cantidad.</p>
+          <a class="giving-btn" href="#dar-form">Quiero dar cada mes</a>
+        </div>
+        <div class="giving-card">
+          <h3>Por Zelle</h3>
+          <p>Escanea el código con la cámara de tu teléfono o la app de tu banco.</p>
+          <img class="giving-qr" src="images/qr-zelle.png" alt="Código QR de Zelle para ofrendar a Iglesia Amistad Atlanta">
+          <p class="giving-small">O envía a: <strong>contacto@amistadatlanta.com</strong></p>
+        </div>
+        <div class="giving-card">
+          <h3>En el servicio</h3>
+          <p>Cada domingo, durante el tiempo de ofrenda.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  
 <!-- ---------- SOBRE NOSOTROS ---------- -->
 <section class="alt" id="nosotros">
   <div class="wrap">
@@ -822,34 +886,6 @@
   </div>
 </article>
     </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ---------- DAR ---------- -->
-<section class="alt" id="dar">
-  <div class="wrap">
-    <div class="dar-panel">
-      <div>
-        <h2>Dar es un acto de adoración</h2>
-        <p>Tus ofrendas sostienen el ministerio de esta iglesia y alcanzan a nuestra comunidad con el evangelio. Gracias por tu fidelidad y generosidad.</p>
-      </div>
-      <div class="dar-methods">
-        <div class="dar-method">
-          <div class="metodo">En el servicio</div>
-          <div class="detalle">Cada domingo, durante el tiempo de ofrenda.</div>
-        </div>
-        <div class="dar-method">
-          <div class="metodo">En línea</div>
-          <div class="detalle">Da de forma segura con tarjeta a través de Zeffy — sin comisiones para la iglesia.</div>
-          <a href="https://www.zeffy.com/en-US/donation-form/adoremos-a-dios-con-nuestros-diezmos-y-ofrendas" class="btn btn-primary" style="margin-top:12px; padding:10px 20px; font-size:0.9rem;" target="_blank" rel="noopener">Dar en línea</a>
-        </div>
-        <div class="dar-method dar-method-qr">
-          <div class="metodo">Por Zelle</div>
-          <div class="detalle">Escanea el código con la cámara de tu teléfono o la app de tu banco.</div>
-          <img src="images/qr-zelle.png" alt="Código QR para dar por Zelle" class="qr-img">
-        </div>
       </div>
     </div>
   </div>
